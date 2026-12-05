@@ -1,0 +1,21 @@
+[project]
+name = "pep-mcp"
+version = "0.1.0"
+description = "MCP server for hybrid search, section-level reading, and cited answers over 747 Python PEPs; local via PEP-RAG with BM25 fallback."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = ["mcp>=1.27", "numpy", "requests"]
+
+[project.scripts]
+pep-mcp = "server:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = []
+
+[tool.uv]
+dev-dependencies = ["pytest"]
